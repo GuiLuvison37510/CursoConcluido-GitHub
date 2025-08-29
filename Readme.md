@@ -8,3 +8,5 @@ Nome do professor: Willian Justen de Vasconcellos.
 
 Curso indicado pelo professor Mateus Roveda, do curso Técnico em Informática da Univates (Universidade do Vale do Taquari).
 Recomendo fortemente, tanto o curso Git e GitHub, quanto o curso de TI da Univates :D
+
+Ps.: É capaz de eu enviar isso tudo cerca de 1 hora depois da prescrita aqui.
