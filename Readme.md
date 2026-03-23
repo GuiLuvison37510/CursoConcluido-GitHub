@@ -1,4 +1,4 @@
-# Git e GitHub - Curso Concluído
+# Git e GitHub - Curso Concluído Teste
 
 Hoje, dia 29 de agosto de 2025, ás 19:38, finalizo meu curso Git e GitHub para iniciantes.
 
